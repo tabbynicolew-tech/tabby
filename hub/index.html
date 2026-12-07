@@ -1,39 +1,40 @@
 <title>Family Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap">
 <style>
 /* Layout: a calm one-column "kitchen binder" — tab strip on top, one section at a time, biggest thing first.
-   Look: "A More Stable Tomorrow" style guide (style-guide/index.html) — deep teal, sage, blush, warm beige, terracotta, charcoal. */
+   Look: Tabitha Williams brand (brand/index.html) — Ivory, Champagne, Blush, Hot Pink, Bright Teal, Pink Foil.
+   Bright Hot Pink (#D9488A) and Bright Teal (#4EC3D9) are for fills; text uses deeper shades so it stays readable. */
 :root{
-  --bg:#fcf9f5; --surface:#ffffff; --ink:#2f3e3e; --muted:#5d6966; --line:#eadcd0;
-  --pine:#0e5a5a; --pine-soft:#f6e9df; --on-pine:#ffffff;
-  --me:#0e5a5a; --me-soft:#dcebea;
-  --mak:#9c4a39; --mak-soft:#f6deda;
-  --kol:#4c6844; --kol-soft:#e4ecdf;
-  --fam:#7a5a3a; --fam-soft:#f6e9df;
-  --warn:#9c4a39; --warn-soft:#f8e1db; --ok:#4c6844;
-  --script:"Playlist Script","Great Vibes",cursive;
-  --display:"Montserrat",ui-sans-serif,system-ui,sans-serif;
+  --bg:#f9f4ee; --surface:#ffffff; --ink:#1f1f1f; --muted:#5e4f55; --line:#e9cfd6;
+  --pine:#b8306f; --pine-soft:#f3e1e7; --on-pine:#ffffff; --accent:#d9488a;
+  --me:#7a5c22; --me-soft:#f4ebd6;
+  --mak:#b8306f; --mak-soft:#fbe3ee;
+  --kol:#0f6f80; --kol-soft:#ddf3f7;
+  --fam:#1f1f1f; --fam-soft:#efe6dc;
+  --warn:#a3264f; --warn-soft:#fbe0e8; --ok:#0f6f80;
+  --script:"Great Vibes",cursive;
+  --display:"Playfair Display",Georgia,serif;
   --body:"Montserrat",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#142020; --surface:#1b2a2a; --ink:#ede6df; --muted:#a9b5b1; --line:#2e3f3e;
-  --pine:#6fb7b0; --pine-soft:#1f3434; --on-pine:#0b1a1a;
-  --me:#6fb7b0; --me-soft:#1f3434; --mak:#e8a595; --mak-soft:#3a2622;
-  --kol:#b5c8a9; --kol-soft:#26301f; --fam:#e2c9a6; --fam-soft:#352b20;
-  --warn:#e8a595; --warn-soft:#3a2622; --ok:#b5c8a9; color-scheme:dark}}
+  --bg:#1e1519; --surface:#2a1e24; --ink:#f6eef0; --muted:#c9b6bd; --line:#43303a;
+  --pine:#f29bc4; --pine-soft:#3a2430; --on-pine:#1e1519; --accent:#f29bc4;
+  --me:#e9d8b4; --me-soft:#3a3122; --mak:#f29bc4; --mak-soft:#3d2331;
+  --kol:#7fd6e6; --kol-soft:#16343a; --fam:#ede0e4; --fam-soft:#34282e;
+  --warn:#ff9fbf; --warn-soft:#45202d; --ok:#7fd6e6; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#142020; --surface:#1b2a2a; --ink:#ede6df; --muted:#a9b5b1; --line:#2e3f3e;
-  --pine:#6fb7b0; --pine-soft:#1f3434; --on-pine:#0b1a1a;
-  --me:#6fb7b0; --me-soft:#1f3434; --mak:#e8a595; --mak-soft:#3a2622;
-  --kol:#b5c8a9; --kol-soft:#26301f; --fam:#e2c9a6; --fam-soft:#352b20;
-  --warn:#e8a595; --warn-soft:#3a2622; --ok:#b5c8a9; color-scheme:dark}
+  --bg:#1e1519; --surface:#2a1e24; --ink:#f6eef0; --muted:#c9b6bd; --line:#43303a;
+  --pine:#f29bc4; --pine-soft:#3a2430; --on-pine:#1e1519; --accent:#f29bc4;
+  --me:#e9d8b4; --me-soft:#3a3122; --mak:#f29bc4; --mak-soft:#3d2331;
+  --kol:#7fd6e6; --kol-soft:#16343a; --fam:#ede0e4; --fam-soft:#34282e;
+  --warn:#ff9fbf; --warn-soft:#45202d; --ok:#7fd6e6; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);margin:0;border-top:8px solid var(--accent)}
 .wrap{max-width:900px;margin:0 auto;padding-inline:16px;padding-block:20px 60px}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
-h1{font-family:var(--script);font-size:2.8rem;font-weight:400;color:var(--pine);line-height:1.1}
+h1{font-family:var(--script);font-size:3rem;font-weight:400;color:var(--pine);line-height:1.1}
 h2{font-size:1.25rem;font-weight:700;color:var(--pine)}
 h3{font-size:1rem;font-weight:600;letter-spacing:.02em}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 16px}
@@ -75,7 +76,7 @@ label.f{display:grid;gap:4px;font-size:.9rem;color:var(--muted)}
 .stuck p{margin:0;font-size:1.2rem}
 .money{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .stat{padding:12px 14px;border-radius:12px;background:var(--pine-soft)}
-.stat b{display:block;font-family:var(--display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.stat b{display:block;font-family:var(--body);font-weight:700;font-size:1.6rem;font-variant-numeric:tabular-nums}
 .stat span{font-size:.85rem;color:var(--muted)}
 .bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;display:flex}
 .bar i{display:block;height:100%}
